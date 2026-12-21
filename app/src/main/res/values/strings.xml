@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">TikScroll</string>
+    <string name="accessibility_service_label">TikScroll Auto Scroll</string>
+    <string name="media_listener_label">TikScroll Deteksi Durasi Video</string>
+    <string name="accessibility_service_description">Mendukung auto scroll mulus untuk TikTok, deteksi durasi video otomatis dari layar pemutar, gestur swipe/double-tap, tombol volume untuk navigasi, dan kontrol melayang hemat baterai. Aplikasi tidak mengumpulkan atau mengirim data layar Anda ke server mana pun.</string>
+    <string name="notification_channel_name">Status TikScroll</string>
+    <string name="notification_channel_desc">Status layanan kontrol cepat TikScroll hemat baterai</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_control">Kontrol</string>
+    <string name="nav_gesture">Gestur</string>
+    <string name="nav_battery">Hemat</string>
+
+    <!-- Status -->
+    <string name="status_active">Auto Scroll Aktif</string>
+    <string name="status_paused">Dijeda</string>
+    <string name="status_waiting_tiktok">Menunggu TikTok</string>
+    <string name="status_need_accessibility">Izin Aksesibilitas Diperlukan</string>
+    <string name="action_start">Mulai Auto Scroll</string>
+    <string name="action_pause">Jeda Auto Scroll</string>
+    <string name="action_open_tiktok">Buka TikTok</string>
+    <string name="action_enable_accessibility">Aktifkan Aksesibilitas</string>
+    <string name="cd_app_hero">Ilustrasi alur gulir halus TikScroll</string>
+</resources>

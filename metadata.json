@@ -1,0 +1,6 @@
+{
+  "name": "TikScroll",
+  "description": "Aplikasi auto scroll akurat untuk TikTok dengan deteksi durasi video otomatis, kontrol kecepatan mulus, dukungan gestur tambahan, dan mode hemat baterai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
